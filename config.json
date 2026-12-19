@@ -1,0 +1,12 @@
+{
+  "links": {
+    "discord": "https://discord.gg/XHtHQBuKmk",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "loadstring": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Zdscsf/Synode_Hub/refs/heads/main/SYNODE_Hub.lua\"))()",
+  "supabase": {
+    "url": "https://rhhtdgiuusztqdvtjkkr.supabase.co",
+    "anonKey": "sb_publishable_CebN1Hpt_tRR1GFl7tTfOA_Q3kQmnI-"
+  }
+}

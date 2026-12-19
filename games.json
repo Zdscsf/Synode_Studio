@@ -1,0 +1,50 @@
+[
+  {
+    "universeId": 73885730,
+    "name": "Prison Life",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  },
+    {
+    "universeId": 504035427,
+    "name": "Zombie Attack",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  },
+    {
+    "universeId": 3967853925,
+    "name": "1 Jump Every Seconds",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  },
+    {
+    "universeId": 111958650,
+    "name": "Arsenal",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  },
+    {
+    "universeId": 1202096104,
+    "name": "Driving Empire",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  },
+    {
+    "universeId": 10774657974,
+    "name": "Name Them All",
+    "maintenance": false,
+    "video": "",
+    "features": [""],
+    "executors": ["Real"]
+  }
+]
