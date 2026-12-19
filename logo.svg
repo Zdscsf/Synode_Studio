@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 76" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SYNODE Hub">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2cc0f7"/>
+      <stop offset="1" stop-color="#0a86c2"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="96" height="72" rx="13" fill="url(#lg)" stroke="#06121b" stroke-width="3"/>
+  <rect x="5" y="5" width="90" height="30" rx="10" fill="#fff" opacity=".12"/>
+  <g transform="translate(8 0) skewX(-12)" fill="none" stroke="#06121b" stroke-width="9" stroke-linejoin="miter">
+    <path d="M41 25 C41 16 21 16 21 26.500 C21 37 41 35 41 47 C41 58 20 58 20 48" stroke-linecap="butt"/>
+    <path d="M51 18 L51 59"/>
+    <path d="M79 18 L79 59"/>
+    <path d="M51 38.5 L79 38.5"/>
+  </g>
+</svg>

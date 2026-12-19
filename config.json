@@ -1,0 +1,12 @@
+{
+  "links": {
+    "discord": "",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "loadstring": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/YOUR-USER/YOUR-REPO/main/loader.lua\"))()",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  }
+}
