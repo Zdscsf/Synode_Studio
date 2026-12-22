@@ -34,7 +34,7 @@
   {
     "universeId": 1202096104,
     "name": "Driving Empire",
-    "maintenance": false,
+    "maintenance": true,
     "video": "",
     "features": ["Auto Farm Truck+Trailer", "Auto Fast Delivery Level", "Anti AFK"],
     "executors": ["Real", "Other executors may work but have not been tested."]
