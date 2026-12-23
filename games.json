@@ -34,9 +34,9 @@
   {
     "universeId": 1202096104,
     "name": "Driving Empire",
-    "maintenance": true,
-    "video": "",
-    "features": ["Auto Farm Truck+Trailer", "Auto Fast Delivery Level", "Anti AFK"],
+    "maintenance": false,
+    "video": "https://www.youtube.com/watch?v=7Qt1TiAAYhY",
+    "features": ["Auto Farm Truck+Trailer", "Auto Fast Delivery Level", "Anti AFK", "Car Boost"],
     "executors": ["Real", "Other executors may work but have not been tested."]
   },
   {
@@ -51,7 +51,7 @@
     "universeId": 10774418142,
     "name": "Firecracker Sim",
     "maintenance": false,
-    "video": "",
+    "video": "https://www.youtube.com/shorts/SJtlQ7W5XmI",
     "features": ["Auto Firecracker"],
     "executors": ["Real", "Other executors may work but have not been tested."]
   },
