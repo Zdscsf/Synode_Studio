@@ -52,7 +52,7 @@
     "name": "Firecracker Sim",
     "maintenance": false,
     "video": "https://www.youtube.com/shorts/SJtlQ7W5XmI",
-    "features": ["Auto Firecracker"],
+    "features": ["Auto Firecracker", "Auto Rebirth", "Freeze player(for AFK)", "Disable Shake, hearing, Flash", "Disable 3D render (for AFK)"],
     "executors": ["Real", "Other executors may work but have not been tested."]
   },
   {
